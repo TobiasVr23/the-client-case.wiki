@@ -21,9 +21,9 @@ Hierna ben ik begonnen met bouwen, ik had eerst een afbeelding gekozen als achte
 Als laatste heb ik wat interactieve delen toegevoegd zoals een hover effect bij de afbeeldingen en van de "Post hier je plant!" een button gemaakt, ook heb ik er nog een zoekbalk aan toegevoegd.
 ![Schermopname (24)](https://user-images.githubusercontent.com/112855854/196139970-8ad67e16-30d7-4322-bea3-83e3a747f3c2.png)
 Dit is het eind product voor sprint 2, ik heb van de opdrachtgever een positieve reactie gekregen en nog goede feedback en ideeën waarmee ik in de volgende sprint veel mee verder kan. 
-
+***
 ## Testen
 Tijdens deze opdracht bleken veel dingen fout te gaan tijdens het testen, afbeeldingen die verkeerd stonden of niet op hun plek wouden blijven als ik iets nieuws toevoegde, buttons die niet wouden werken etc. Gelukkig is alles wel weer goed op zijn plaats en ben ik tevreden met hoe mijn website er nu uitziet maar ik realiseerde wel hoe lastig het is als je dingen aan je code toevoegt en een hoop weer fout gaat.
-
+***
 ## Integreren
 Ik heb de website nog interactief gemaakt door een zoekbalk toe te voegen, de "Post hier je plant" button responsive te maken en door een hover functie bij de plant-afbeeldingen te zetten.
