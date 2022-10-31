@@ -11,8 +11,9 @@ Dit is het resultaat van de debriefing:
 Ik heb eerst een aantal schetsen gemaakt zodat ik kon kijken op welke manieren ik mijn ideeën neer zou kunnen zetten. Hierbij heb ik dus vooral de layouts steeds veranderd omdat ik dat het belangrijkst vind. Hier is de lofi schets van de layout die ik heb gekozen:
 ![unnamed](https://user-images.githubusercontent.com/112855854/198997454-a6980dbd-0f68-4ab2-9603-1329ebcd3537.jpg)
 Om een beter beeld van de schets te krijgen heb ik in Figma een HiFi schets gemaakt, deze kan ik gebruiken als voorbeeld wanneer ik ga bouwen zodat ik weet hoe en wat ik als resultaat wil.
+***
 ![Untitled](https://user-images.githubusercontent.com/112855854/193009093-6cefd0ad-e463-41df-82e1-087b523c8931.png)
-
+***
 # Bouwen
 Hierna ben ik begonnen met bouwen, ik had eerst een afbeelding gekozen als achtergrond en daaroverheen een header gedaan met wat content van Buurtcampus Oost. Daarna ben ik begonnen met het deel in het midden, hierbij had ik eerst voor elk vlak een div gemaakt maar uiteindelijk heb ik die flink kunnen inkorten door ze allemaal onder 1 naam te vernoemen
 ![Schermopname (23)](https://user-images.githubusercontent.com/112855854/196139330-9743b9ec-3189-43b2-b9c7-1269e0eef6bf.png)
