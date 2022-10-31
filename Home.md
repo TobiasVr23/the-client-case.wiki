@@ -1,7 +1,11 @@
 # Analyseren
 Dit project begon eerst met de briefing, hierbij vertelde de opdrachtgever wat ze van mij en mijn groepje verwachtte. Uiteindelijk na het gesprek heb ik samen met mijn groepje alles op een rijtje gezet wat van pas kan komen tijdens deze opdracht.
 Dit is het resultaat van de debriefing:
+***
+
 ![Schermopname (26)](https://user-images.githubusercontent.com/112855854/199000775-2a67cfd2-542c-494b-94f3-db41753ba36d.png)
+
+***
 
 # Ontwerpen
 Ik heb eerst een aantal schetsen gemaakt zodat ik kon kijken op welke manieren ik mijn ideeën neer zou kunnen zetten. Hierbij heb ik dus vooral de layouts steeds veranderd omdat ik dat het belangrijkst vind. Hier is de lofi schets van de layout die ik heb gekozen:
