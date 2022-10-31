@@ -1,5 +1,5 @@
 Ik ben eerst begonnen met schetsen en uit de paar die ik heb gemaakt, heb ik deze uitgekozen aan verder te werken.
-![WIN_20220929_12_29_37_Pro](https://user-images.githubusercontent.com/112855854/193008430-de55f98b-a07e-48bb-85f9-a9b13a26765f.jpg)
+[![WIN_20220929_12_29_37_Pro](https://user-images.githubusercontent.com/112855854/193008430-de55f98b-a07e-48bb-85f9-a9b13a26765f.jpg)](https://mail.google.com/mail/u/0?ui=2&ik=25265a6ef8&attid=0.1&permmsgid=msg-a:r-7660736262836887194&th=1842dc823e21b570&view=fimg&fur=ip&sz=s0-l75-ft&attbid=ANGjdJ_CCXU0NmyEIwzyVbFZw5yusLE-0evdc-p9e31lhq8Y-5P-9CVj0ZW1HdSxmtrgvgJcQjcDQgfjcYz7rO1HARbfY9c8Hbv_qOiDf70E7Flxf0cujXNZbj8Cv08&disp=emb&realattid=1842dc812bbd09e36671)
 Om een beter beeld van de schets te krijgen heb ik in Figma een HiFi schets gemaakt, hiermee heb ik een duidelijk voorbeeld hoe ik mijn website eruit wil laten zien.
 ![Untitled](https://user-images.githubusercontent.com/112855854/193009093-6cefd0ad-e463-41df-82e1-087b523c8931.png)
 Hierna ben ik begonnen met bouwen, ik had eerst een afbeelding gekozen als achtergrond en daaroverheen een header gedaan met wat content van Buurtcampus Oost. Daarna ben ik begonnen met het deel in het midden, hierbij had ik eerst voor elk vlak een div gemaakt maar uiteindelijk heb ik die flink kunnen inkorten door ze allemaal onder 1 naam te vernoemen
